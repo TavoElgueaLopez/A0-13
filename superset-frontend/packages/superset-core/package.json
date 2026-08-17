@@ -16,20 +16,20 @@
     "@babel/preset-env": "^7.28.5",
     "@babel/preset-react": "^7.26.3",
     "@babel/preset-typescript": "^7.26.0",
-    "install": "^0.13.0",
-    "npm": "^11.7.0",
-    "typescript": "^5.0.0",
     "@emotion/styled": "^11.14.1",
-    "@types/lodash": "^4.17.21",
     "@testing-library/dom": "^8.20.1",
     "@testing-library/jest-dom": "*",
     "@testing-library/react": "^12.1.5",
     "@testing-library/react-hooks": "*",
     "@testing-library/user-event": "*",
+    "@types/lodash": "^4.17.25",
     "@types/react": "*",
     "@types/react-loadable": "*",
     "@types/react-window": "^1.8.8",
-    "@types/tinycolor2": "*"
+    "@types/tinycolor2": "*",
+    "install": "^0.13.0",
+    "npm": "^11.7.0",
+    "typescript": "^5.0.0"
   },
   "peerDependencies": {
     "@emotion/cache": "^11.4.0",
@@ -37,13 +37,13 @@
     "@emotion/styled": "^11.14.1",
     "@fontsource/fira-code": "^5.2.6",
     "@fontsource/inter": "^5.2.6",
+    "antd": "^5.26.0",
+    "lodash": "^4.17.21",
     "nanoid": "^5.0.9",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
     "react-loadable": "^5.5.0",
-    "tinycolor2": "*",
-    "lodash": "^4.17.21",
-    "antd": "^5.26.0"
+    "tinycolor2": "*"
   },
   "scripts": {
     "clean": "rm -rf lib tsconfig.tsbuildinfo",
