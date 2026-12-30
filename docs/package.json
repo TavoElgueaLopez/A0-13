@@ -54,7 +54,7 @@
     "antd": "^6.1.2",
     "caniuse-lite": "^1.0.30001762",
     "docusaurus-plugin-less": "^2.0.2",
-    "js-yaml": "^4.1.1",
+    "js-yaml": "^4.3.3",
     "js-yaml-loader": "^1.2.2",
     "json-bigint": "^1.0.0",
     "less": "^4.5.1",
